@@ -17,7 +17,7 @@ The project consists of a **Next.js frontend** and a **FastAPI backend**, with P
 * ⚡ Next.js-based frontend
 * 🚀 FastAPI backend
 * 🗄️ PostgreSQL database
-* 🔐 JWT-based authentication infrastructure
+* 🔐 JWT-based authentication infrastructure 
 * 🌐 Configurable CORS support
 * 🔑 Gemini API integration
 * 🐳 Docker Compose support for PostgreSQL
