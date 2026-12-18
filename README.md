@@ -4,7 +4,7 @@
 
 QB8R63
 
-LifeOS-AI is a privacy-first personal context intelligence system designed to help users understand their personal context and make better use of information across their daily lives.
+LifeOS-AI is a privacy-first personal context intelligence system designed to help users understand their personal context and make better use of information across their daily lives. 
 
 The project consists of a **Next.js frontend** and a **FastAPI backend**, with PostgreSQL used for persistent data storage and Google Gemini used as the AI provider.
   
