@@ -21,7 +21,7 @@ The project consists of a **Next.js frontend** and a **FastAPI backend**, with P
 * 🌐 Configurable CORS support
 * 🔑 Gemini API integration
 * 🐳 Docker Compose support for PostgreSQL
-* ❤️ Backend health-check endpoint
+* ❤️ Backend health-check endpoint 
 * 🔧 Environment-based configuration
 
 > **Note:** LifeOS-AI is currently under active development. Some integrations and features may still be incomplete or experimental.
