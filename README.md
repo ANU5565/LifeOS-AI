@@ -13,7 +13,7 @@ The project consists of a **Next.js frontend** and a **FastAPI backend**, with P
 ## ✨ Features
 
 * 🤖 AI-powered personal context intelligence 
-* 🧠 Privacy-first approach to personal information
+* 🧠 Privacy-first approach to personal information  
 * ⚡ Next.js-based frontend
 * 🚀 FastAPI backend
 * 🗄️ PostgreSQL database
