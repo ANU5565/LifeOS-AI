@@ -121,7 +121,7 @@ Before running the project locally, install:
 
 * **Git**
 * **Node.js** and npm
-* **Python 3**
+* **Python 3**  
 * **PostgreSQL** or Docker
 * A **Google Gemini API key**
 
