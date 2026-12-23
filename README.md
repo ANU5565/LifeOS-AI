@@ -111,7 +111,7 @@ The backend is built using:
 * Pydantic Settings
 * Google Gemini
 
-The backend API runs on port `8000` by default.
+The backend API runs on port `8000` or `8001` by default.
 
 ---
 
