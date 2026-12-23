@@ -561,11 +561,6 @@ LifeOS-AI is an actively developing project.
 
 The current repository establishes the frontend, backend, database configuration, environment configuration, and foundational API structure. Additional personal-context intelligence and integrations can be developed as the project evolves.
 
----
-
-# 📄 License
-
-If a license is added to the repository, this section should be updated with the corresponding license information.
 
 ---
 
